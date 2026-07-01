@@ -1,0 +1,123 @@
+canonical_identifier: bkk:krp/KR6r0051/v1
+canonical_location: https://kanripo.org/bkk/KR6r0051/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 付法藏因緣傳
+  identifiers:
+    alt_id:
+    - T50n2058
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T50/T50n2058.xml
+    old_id: T50n2058
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 金藏乙-CB
+  label: 金藏乙-CB
+  source_xml_id: wit6
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit7
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0051_000.yaml, hash: 'sha256:33319ed65c33df1950b77778524bdfbcfbfe63386625e17e69e1bf95ffba4813'}
+  - {seq: 1, filename: KR6r0051_001.yaml, hash: 'sha256:cb246118baa05618d8968899a30bd00b651de0d61162d80f8c4637907d6bd714'}
+  - {seq: 2, filename: KR6r0051_002.yaml, hash: 'sha256:ef2c631a1b284fd7cc02197edf449a2b1519c2099a69c4bfc88b35f032a6ffcc'}
+  - {seq: 3, filename: KR6r0051_003.yaml, hash: 'sha256:60f2f0a270c14379abdff9db3069cf5cb49d1757f5a16c2f982bdbadb0322f45'}
+  - {seq: 4, filename: KR6r0051_004.yaml, hash: 'sha256:2bf68ac5f4db4f80e255ef9debeaa0364f3ed33c3c1f56685b3583c47ed3c6b6'}
+  - {seq: 5, filename: KR6r0051_005.yaml, hash: 'sha256:894aa500375bb85d98987f6ae55fa13b1a66cdba495d4070e1577bcc668e7d16'}
+  - {seq: 6, filename: KR6r0051_006.yaml, hash: 'sha256:3edc994d5c0dcefe8d7c651b00e0f04dec749373988afb3006e9949cdabf1baa'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0051_001.markers.yaml, hash: 'sha256:b8c3fc0ee24f681386638cf989857df5a256d9f70a6b4694ec65ca4a8aaa7ca2'}
+  - {seq: 2, role: markers, filename: assets/KR6r0051_002.markers.yaml, hash: 'sha256:633c96c4b2d734f39786984cfa412d77c4a984137784e3898629628ad5d70edd'}
+  - {seq: 3, role: markers, filename: assets/KR6r0051_003.markers.yaml, hash: 'sha256:257783fc81e961b743cd573cc134697fa389ded245f3d37a1015786277431b26'}
+  - {seq: 4, role: markers, filename: assets/KR6r0051_004.markers.yaml, hash: 'sha256:ee3a8d2f0b1805ba34ad595d5a26a03bb4cd4e63a22f07d44d538029f2e4af92'}
+  - {seq: 5, role: markers, filename: assets/KR6r0051_005.markers.yaml, hash: 'sha256:3f4f80b213f57c326bd56f53609022d677ca6665713be62984374dfda7375aa3'}
+  - {seq: 6, role: markers, filename: assets/KR6r0051_006.markers.yaml, hash: 'sha256:319d7cc99e38f4f0cb044c021dcc1249bdf0bf92666d2216a4689a457d377bf1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0051_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5814
+  label: 付法藏因緣傳卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0051_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 5102
+  label: 付法藏因緣傳卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0051_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6093
+  label: 付法藏因緣傳卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0051_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 5923
+  label: 付法藏因緣傳卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0051_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 7952
+  label: 付法藏因緣傳卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0051_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 5492
+  label: 付法藏因緣傳卷第六
+  type: juan
+  level: 1
+hash: sha256:303800ff6b47a0ec93c9cd7f2a8a3aa02c2addcc41262c19ca5620a3b706a853
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

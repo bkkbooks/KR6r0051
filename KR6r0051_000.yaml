@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0051/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 付法藏因緣傳
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T50/T50n2058.xml
+    old_id: T50n2058
+hash: sha256:33319ed65c33df1950b77778524bdfbcfbfe63386625e17e69e1bf95ffba4813
