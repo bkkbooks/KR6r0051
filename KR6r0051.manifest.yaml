@@ -43,19 +43,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0051_000.yaml, hash: 'sha256:33319ed65c33df1950b77778524bdfbcfbfe63386625e17e69e1bf95ffba4813'}
-  - {seq: 1, filename: KR6r0051_001.yaml, hash: 'sha256:cb246118baa05618d8968899a30bd00b651de0d61162d80f8c4637907d6bd714'}
-  - {seq: 2, filename: KR6r0051_002.yaml, hash: 'sha256:ef2c631a1b284fd7cc02197edf449a2b1519c2099a69c4bfc88b35f032a6ffcc'}
-  - {seq: 3, filename: KR6r0051_003.yaml, hash: 'sha256:60f2f0a270c14379abdff9db3069cf5cb49d1757f5a16c2f982bdbadb0322f45'}
-  - {seq: 4, filename: KR6r0051_004.yaml, hash: 'sha256:2bf68ac5f4db4f80e255ef9debeaa0364f3ed33c3c1f56685b3583c47ed3c6b6'}
-  - {seq: 5, filename: KR6r0051_005.yaml, hash: 'sha256:894aa500375bb85d98987f6ae55fa13b1a66cdba495d4070e1577bcc668e7d16'}
-  - {seq: 6, filename: KR6r0051_006.yaml, hash: 'sha256:3edc994d5c0dcefe8d7c651b00e0f04dec749373988afb3006e9949cdabf1baa'}
+  - {seq: 1, filename: KR6r0051_001.yaml, hash: 'sha256:3710dfbd170dfc85cdb3d7fb38e0fdeff748795e4a9a8fcc720b40e7c065cd56'}
+  - {seq: 2, filename: KR6r0051_002.yaml, hash: 'sha256:9c3dbc6dd648f75dd62e3e95e141c9f95624dfa1ff3296c91c923ba5de8c5be7'}
+  - {seq: 3, filename: KR6r0051_003.yaml, hash: 'sha256:15eb4d784e0712d61ad3e68c3f544bf1fccdb1d56f5b4067fabc763c40324526'}
+  - {seq: 4, filename: KR6r0051_004.yaml, hash: 'sha256:bd60cde7ff07651c087000070ed486879d4c22c8da0704810b38c072dc1abb85'}
+  - {seq: 5, filename: KR6r0051_005.yaml, hash: 'sha256:110dffdeeb4913442214ec10d4fa32b30f7b46e5e2df648abee1a3b6d2b447f4'}
+  - {seq: 6, filename: KR6r0051_006.yaml, hash: 'sha256:7c779539158f5501d1b2a5fc715cc9f53f7f14c054a259a61623a77d00cd5744'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0051_001.markers.yaml, hash: 'sha256:b8c3fc0ee24f681386638cf989857df5a256d9f70a6b4694ec65ca4a8aaa7ca2'}
-  - {seq: 2, role: markers, filename: assets/KR6r0051_002.markers.yaml, hash: 'sha256:633c96c4b2d734f39786984cfa412d77c4a984137784e3898629628ad5d70edd'}
-  - {seq: 3, role: markers, filename: assets/KR6r0051_003.markers.yaml, hash: 'sha256:257783fc81e961b743cd573cc134697fa389ded245f3d37a1015786277431b26'}
-  - {seq: 4, role: markers, filename: assets/KR6r0051_004.markers.yaml, hash: 'sha256:ee3a8d2f0b1805ba34ad595d5a26a03bb4cd4e63a22f07d44d538029f2e4af92'}
-  - {seq: 5, role: markers, filename: assets/KR6r0051_005.markers.yaml, hash: 'sha256:3f4f80b213f57c326bd56f53609022d677ca6665713be62984374dfda7375aa3'}
-  - {seq: 6, role: markers, filename: assets/KR6r0051_006.markers.yaml, hash: 'sha256:319d7cc99e38f4f0cb044c021dcc1249bdf0bf92666d2216a4689a457d377bf1'}
+  - {seq: 0, role: markers, filename: assets/KR6r0051_000.markers.yaml, hash: 'sha256:e22320fac22e89a7869340a09fd70ad65efaffc36494b9893f1df3cee2963229'}
+  - {seq: 1, role: markers, filename: assets/KR6r0051_001.markers.yaml, hash: 'sha256:ecfc6d5614a320ec4262ace285978c8a8e4a43f15071e077d4ca2a107a016e40'}
+  - {seq: 2, role: markers, filename: assets/KR6r0051_002.markers.yaml, hash: 'sha256:bb7fe09a8a0f29d3faa02936fd3b322b9cf18a2b71d338b30b84167b364ec8da'}
+  - {seq: 3, role: markers, filename: assets/KR6r0051_003.markers.yaml, hash: 'sha256:2e61b772fa32efc0cb1c5a84003bafd3c540a4742809567beff05219cd1b3168'}
+  - {seq: 4, role: markers, filename: assets/KR6r0051_004.markers.yaml, hash: 'sha256:be90493a673d7caf2b3de3a7a22936a887413ac0793b9d1b23ea4da85a91b7c0'}
+  - {seq: 5, role: markers, filename: assets/KR6r0051_005.markers.yaml, hash: 'sha256:e1b12bceb1578d8b88fe2f755bb29dd446c1e4232b66d02b079f9bcff5b62210'}
+  - {seq: 6, role: markers, filename: assets/KR6r0051_006.markers.yaml, hash: 'sha256:c7c178c9d14bd472092a1d7a26dd6c97f3006d673992da82a26ffe00b520ee52'}
 table_of_contents:
 - ref:
     seq: 1
@@ -117,7 +118,4 @@ table_of_contents:
   label: 付法藏因緣傳卷第六
   type: juan
   level: 1
-hash: sha256:303800ff6b47a0ec93c9cd7f2a8a3aa02c2addcc41262c19ca5620a3b706a853
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a7fcfa35df7d7b1795892a4f6460cedb8540004efcb21ae041894f17665437fc
